@@ -4,7 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
   onlyBuiltDependencies:
-    - '*'
+    - '@tailwindcss/oxide'
+    - sharp
+    - unrs-resolver
 
 importers:
 
