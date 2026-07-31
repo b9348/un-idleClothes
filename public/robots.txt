@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uic.srewlv.com/sitemap.xml

@@ -1,4 +1,10 @@
+import type {Metadata} from 'next';
 import Link from 'next/link';
+
+export const metadata: Metadata = {
+  title: '页面未找到',
+  description: '抱歉，您访问的页面不存在或已被移除。',
+};
 
 export default function NotFound() {
   return (
